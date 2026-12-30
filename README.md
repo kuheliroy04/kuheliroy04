@@ -1,16 +1,18 @@
-## Hi there 👋
+# Kuheli Roy
 
-<!--
-**kuheliroy04/kuheliroy04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-kuheli--roy-0e0e10?style=flat-square&logo=linkedin&logoColor=white&labelColor=d62828)](https://www.linkedin.com/in/kuheli-roy)
+[![Portfolio](https://img.shields.io/badge/Portfolio-kuheliroy04.github.io-0e0e10?style=flat-square&labelColor=d62828)](https://kuheliroy04.github.io/)
 
-Here are some ideas to get you started:
+### Summary
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+B.Tech Computer Science and Engineering (Cyber Security) student at Garden City University, Bengaluru (`2025–2029`). Focused on building web applications with React, Next.js, TypeScript, and SQL/NoSQL databases, with foundational training in Cyber Security, Data Analytics, and AI fundamentals. Seeking internships and practical software development opportunities.
+
+### Tech Stack
+
+| Category | Technologies |
+| --- | --- |
+| **Languages** | Python, Java, C, JavaScript, TypeScript |
+| **Web Development** | HTML, CSS, React.js, Next.js |
+| **Backend & Database** | REST APIs, MongoDB, SQL, Supabase, Firebase |
+| **Tools & Concepts** | Git, GitHub, VS Code, OOP, Data Structures, Debugging, SDLC |
+| **Additional** | Data Analytics, Cybersecurity Fundamentals, AI Fundamentals, Generative AI Tools |
